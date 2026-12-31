@@ -1,0 +1,25 @@
+ .ms-bank, .ms-bank * {box-sizing:border-box;}
+.ms-bank {max-width:620px;width:100%;margin:12px auto;padding:24px 24px 18px;border:1px solid #fff;border-radius:20px;background:radial-gradient(ellipse at 10% 0%,#fcf8fb 0%,transparent 42%),linear-gradient(135deg,#f8f5fa,#f1eef6 55%,#f9f3f8);color:#61576f;font:13px/1.6 Arial,sans-serif;}
+.ms-bank .ms-brand,.ms-bank .ms-footer {text-align:center;text-transform:uppercase;letter-spacing:2.5px;font-size:9px;color:#897b96;}
+.ms-bank .ms-seal {width:76px;height:76px;margin:17px auto 12px;border:1px solid #c9bfd5;border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;background:radial-gradient(circle,#fff,#e9e3f0);font:32px Georgia,serif;color:#61576f;}
+.ms-bank .ms-seal:before {content:'';position:absolute;inset:5px;border:1px solid #d5ccdf;border-radius:50%;}
+.ms-bank .ms-title {text-align:center;font:26px/1.2 Georgia,serif;letter-spacing:3px;text-transform:uppercase;color:#61576f;}
+.ms-bank .ms-sub {text-align:center;font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-top:8px;color:#897b96;}
+.ms-bank .ms-moons {text-align:center;letter-spacing:8px;color:#897b96;margin:13px 0;}
+.ms-bank .ms-intro {text-align:center;max-width:440px;margin:0 auto 20px;font-size:12px;line-height:1.8;}
+.ms-bank .ms-section {margin:14px 0;background:rgba(255,255,255,.55);border:1px solid #fff;border-radius:12px;overflow:hidden;}
+.ms-bank .ms-head {display:flex;align-items:center;gap:12px;padding:13px 15px;background:linear-gradient(100deg,#e7e1ef,#f4edf3);}
+.ms-bank .ms-symbol {flex:none;width:38px;height:38px;border:1px solid #fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font:22px Georgia,serif;color:#897b96;background:#f8f5fa;}
+.ms-bank .ms-en {font-size:9px;letter-spacing:2px;color:#897b96;}
+.ms-bank .ms-ru {font:17px Georgia,serif;letter-spacing:1px;text-transform:uppercase;}
+.ms-bank .ms-num {margin-left:auto;font:20px Georgia,serif;color:#c9bfd5;}
+.ms-bank .ms-rows {padding:5px 13px 8px;}
+.ms-bank .ms-row {display:flex;align-items:center;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid #e8e2ed;}
+.ms-bank .ms-row:last-child {border-bottom:0;}
+.ms-bank .ms-label {min-width:0;overflow-wrap:anywhere;}
+.ms-bank .ms-value {flex:none;min-width:68px;text-align:right;padding:3px 9px;border-radius:6px;background:#eee8f3;color:#61576f;font-size:12px;font-weight:bold;white-space:nowrap;}
+.ms-bank .ms-footer {margin-top:16px;}
+@media(max-width:420px){.ms-bank{padding:16px 10px}.ms-bank .ms-title{font-size:21px;letter-spacing:1px}.ms-bank .ms-rows{padding:4px 9px}.ms-bank .ms-row{gap:7px}.ms-bank .ms-value{min-width:54px;padding:3px 5px;font-size:11px}}
+
+.ms-bank .ms-pick{width:100%;border:0;border-bottom:1px solid #e8e2ed;background:transparent;color:inherit;font:inherit;text-align:left;cursor:pointer;border-radius:0;appearance:none}.ms-bank .ms-pick:hover,.ms-bank .ms-active{background:#e8e0ef}.ms-bank .ms-active .ms-value{background:#d9cce5}.ms-bank .ms-calc{padding:16px;background:#fff9;border:1px solid white;border-radius:12px}.ms-bank .ms-calc p{font-size:11px}.ms-bank .ms-line,.ms-bank .ms-sum{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid #e8e2ed}.ms-bank .ms-sum{font-size:17px;margin:8px 0}.ms-bank .ms-actions{display:flex;flex-wrap:wrap;gap:8px}.ms-bank .ms-actions button,.ms-bank .ms-minus{font:inherit;color:#61576f;background:#e7e1ef;border:1px solid white;border-radius:7px;padding:6px 10px;cursor:pointer}.ms-bank .ms-send{flex:1}.ms-bank .ms-msg{font-size:11px;margin-top:8px}.ms-bank .ms-preview{width:100%;min-height:130px;margin-top:10px;font:inherit;color:inherit}
+.ms-bank .ms-intro{display:block;width:90%;margin:12px auto 20px;padding:0;text-indent:0;text-align:center!important}.ms-bank .ms-transfer{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 0}.ms-bank .ms-transfer input,.ms-bank .ms-preview{width:100%;border:1px solid #d5ccdf;border-radius:7px;background:#fff9;padding:8px;color:inherit;font:inherit}.ms-bank .ms-transfer label{font-size:11px}.ms-bank .ms-msg{min-height:18px}.ms-bank .ms-preview{display:block}@media(max-width:420px){.ms-bank .ms-transfer{grid-template-columns:1fr}}
